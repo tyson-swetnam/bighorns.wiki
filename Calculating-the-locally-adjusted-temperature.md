@@ -6,9 +6,14 @@ _S<sub>i</sub>_ = _R<sub>global</sub>_ / _R<sub>flat</sub>_ where _R<sub>global<
 
 The locally adjusted air temperature is then calculated as: _T<sub>air</sub>_ * _S<sub>i</sub>_ = _T<sub>local</sub>_
 
-
-
 Other examples:
 
 [Gupta and Tarboton 2016](http://hydrology.usu.edu/dtarb/Gupta_Tarboton_EMS_2016_AuthorVersion.pdf)
 Temperatures are estimated using the [MTCLIM](http://www.ntsg.umt.edu/project/mt-clim.php) or [DAYMET](https://daymet.ornl.gov/) technique. 
+
+## Calculating hourly temperature
+
+the minimum and maximum daily recorded ambient temperature with a [simple cosine fit](http://www.dtic.mil/dtic/tr/fulltext/u2/a240394.pdf)
+
+Calculate hourly temps in R: [Interpo.T](https://cran.r-project.org/web/packages/Interpol.T/Interpol.T.pdf)
+
