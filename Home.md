@@ -1,30 +1,20 @@
-Welcome to the Bighorns science wiki!
+# Welcome to the Wiki!
 
-# Building a VM on Atmosphere
+These are the instructions for running the analysis, or running the same analysis workflow with a different input data set.
 
-After you're signed up and have access to Atmosphere, you can launch instances with software ready to do the analyses.
+First, you'll need to set up a computational environment with RStudio, QGIS and GRASS. We have provided instructions in the [`/atmo`](https://github.com/tyson-swetnam/bighorns/tree/master/atmo) directory for setting up an Atmosphere VM. 
 
-In Atmosphere, we have `ez` installation scripts for installing a few critical software (R and Python, Singularity and Docker)
-
-Install Anaconda Python with R:
+Alternately, you can clone this repository to your local machine and run the analysis there. You will need to have [Singularity](https://singularity.lbl.gov/index.html) and [Docker](https://www.docker.com/) installed in that case.
 
 ```
-ezj -R -3
+git clone https://github.com/tyson-swetnam/bighorns
 ```
 
 ```
-conda install -c r r-essentials
+cd bighorns
 ```
 
-Install Docker:
-
-```
-ezd
 ```
 
-Install Singularity:
-
 ```
-ezs
-```
-
+ 
